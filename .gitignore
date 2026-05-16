@@ -1,0 +1,17 @@
+﻿# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Local/generated app data
+vector_store/
+ragas_results.csv
